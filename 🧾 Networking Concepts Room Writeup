@@ -1,0 +1,27 @@
+The Networking Concepts room provides a solid introduction to how networks function and how systems communicate over the internet. 🌐
+
+Throughout this room, I explored fundamental topics such as the OSI Model, which defines how data moves through different layers, and the TCP/IP Model, which is the backbone of modern internet communication.
+
+I gained hands-on experience with essential protocols like:
+
+HTTP/HTTPS for web communication
+DNS for domain resolution
+FTP for file transfer
+
+Additionally, I learned about IP addressing, including subnetting and the differences between IPv4 and IPv6, which are critical for network configuration and security.
+
+🔐 From a cybersecurity perspective, this room introduced common network-based attacks such as:
+
+Man-in-the-Middle (MITM)
+Distributed Denial of Service (DDoS)
+
+Understanding these attacks helped me grasp the importance of secure protocols and defensive mechanisms like firewalls.
+
+💡 Key Takeaways
+Networking is the backbone of cybersecurity 🧠
+Protocols define how systems communicate 📡
+Security starts with understanding network behavior 🔐
+Practical tools enhance learning and real-world skills 🛠️
+🏁 Conclusion
+
+Completing this room strengthened my foundational knowledge in networking and prepared me for more advanced cybersecurity topics such as penetration testing and network security analysis. 🚀
